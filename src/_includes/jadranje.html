@@ -85,7 +85,7 @@ layout: base.html
                     {% if sp %}
                         <div class="flex justify-center items-center">
                             {% if sp.link %}
-                                <a href="{{ sp.link }}">
+                                <a href="{{ sp.link }}" target="_blank" rel="noopener noreferrer">
                             {% endif %}
                                     <img src="/assets/sponsor/{{ sponsor }}.{{ sp.ext}}" alt="{{ sp.name }}" class="max-w-full max-h-24">
                             {% if sp.link %}
