@@ -82,5 +82,10 @@
     "name": "Zavarovalnica Maribor",
     "link": "https://www.zav-sava.si",
     "ext": "jpg"
+  },
+  "stow": {
+    "name": "STOW",
+    "link": "https://stow.si/",
+    "ext": "png"
   }
 }
