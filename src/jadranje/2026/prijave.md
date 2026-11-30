@@ -16,4 +16,5 @@ eleventyExcludeFromCollections: true
 | 7. | Praznični dan ![PD](/assets/2026/boats/praznicnidan.jpg)     | Pogo 850            | Emil Kozamernik   |   2   |
 | 8. | Trma          ![Trma](/assets/2026/boats/trma.jpg)           | Elan 333            | Kristjan Benedik  |   4   |
 | 9. | Fado          ![Fado](/assets/2026/boats/fado.jpg)           | Salona 37           | Tomaž Kogovšek    |   4   |
-| 10.| Lunga         ![Lunga](/assets/2026/boats/lunga.jpg)         | Elan 362            | Vinko Božič.      |   3   |
+| 10.| Lunga         ![Lunga](/assets/2026/boats/lunga.jpg)         | Elan 362            | Vinko Božič       |   3   |
+| 11.| 2krigla       ![2krigla](/assets/2026/boats/2krigla.jpg)     | Salona 37           | Rok Volk          |   3   |
